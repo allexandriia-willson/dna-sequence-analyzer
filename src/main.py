@@ -10,13 +10,14 @@ from analyzer import (
 )
 
 from file_handler import read_fasta_file
+
+# Read sequence from FASTA file
 sequence = read_fasta_file (
     "sample_data/test_sequence.fasta"
 )
 
-print(sequence)
-
 if validate_sequence(sequence):
+
     counts = count_nucleotides(sequence)
     gc_content = calculate_gc_content(sequence)
     complement = get_complement(sequence)
@@ -33,6 +34,7 @@ if validate_sequence(sequence):
     print(f"C: {counts['C']}")
 
     print(f"\nGC Content: {gc_content:.2f}%")
+
     print(f"\nComplement: {complement}")
     print(f"Reverse Complement: {reverse_complement}")
     print(f"RNA Transcript: {rna_sequence}")
