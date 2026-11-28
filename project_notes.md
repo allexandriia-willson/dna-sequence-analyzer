@@ -10,8 +10,8 @@ I'm trying to build a Python application that will analyze DNA sequences and per
 - Generate reverse complement sequences
 
 ## Future Features (Ver. 2)
-- [ ] RNA transcription
-- [ ] FASTA file support
+- [X] RNA transcription
+- [X] FASTA file support
 - [ ] Motif searching
 - [ ] Open Reading Frame detection
 - [ ] Protein translation
