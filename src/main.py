@@ -9,7 +9,12 @@ from analyzer import (
     transcribe_to_rna
 )
 
-sequence = input("Enter a DNA sequence: ")
+from file_handler import read_fasta_file
+sequence = read_fasta_file (
+    "sample_data/test_sequence.fasta"
+)
+
+print(sequence)
 
 if validate_sequence(sequence):
     counts = count_nucleotides(sequence)
