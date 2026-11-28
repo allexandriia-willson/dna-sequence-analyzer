@@ -9,3 +9,14 @@ def count_nucleotides(sequence):
     }
 
     return counts
+
+def calculate_gc_content(sequence):
+    sequence = sequence.upper()
+
+    g_count = sequence.count("G")
+    c_count = sequence.count("C")
+
+    gc_content = ((g_count + c_count) /
+                  len(sequence)) * 100
+
+    return gc_content
