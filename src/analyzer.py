@@ -43,3 +43,9 @@ def get_reverse_complement(sequence):
     reverse_complement = complement[::-1] # is python slicing
 
     return reverse_complement
+
+def transcribe_to_rna(sequence):
+    sequence = sequence.upper()
+    rna = sequence.replace("T", "U")
+
+    return rna 
