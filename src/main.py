@@ -9,13 +9,16 @@ if validate_sequence(sequence):
     counts = count_nucleotides(sequence)
     gc_content = calculate_gc_content(sequence)
 
-    print("Valid DNA sequence")
+    print("\n=== DNA Analysis Report ===")
+    print(f"\nSequence Length: {len(sequence)}")
+
+    print("\nNucleotide Counts")
     print(f"A: {counts['A']}")
     print(f"T: {counts['T']}")
     print(f"G: {counts['G']}")
     print(f"C: {counts['C']}")
 
-    print(f"GC Content: {gc_content:.2f}%")
+    print(f"\nGC Content: {gc_content:.2f}%")
 
 else:
     print("Invalid DNA sequence")
