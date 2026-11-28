@@ -1,3 +1,4 @@
+# counts A, T, G, C
 def count_nucleotides(sequence):
     sequence = sequence.upper()
 
@@ -10,6 +11,7 @@ def count_nucleotides(sequence):
 
     return counts
 
+# calculates GC percentage
 def calculate_gc_content(sequence):
     sequence = sequence.upper()
 
@@ -21,6 +23,7 @@ def calculate_gc_content(sequence):
 
     return gc_content
 
+# creates complementary strand
 def get_complement(sequence):
     sequence = sequence.upper()
 
@@ -38,14 +41,33 @@ def get_complement(sequence):
 
     return complement
 
+# creates reverse complement
 def get_reverse_complement(sequence):
     complement = get_complement(sequence)
     reverse_complement = complement[::-1] # is python slicing
 
     return reverse_complement
 
+# converts DNA to RNA
 def transcribe_to_rna(sequence):
     sequence = sequence.upper()
     rna = sequence.replace("T", "U")
 
-    return rna 
+    return rna
+
+# finds highest count nucleotide
+def get_most_common_base(counts):
+    return max(counts, key=counts.get)
+
+# finds lowest count nucleotide
+def get_least_common_base(counts):
+    return min(counts, key=counts.get)
+
+# finds a DNA pattern inside a sequence
+def find_motif(sequence, motif):
+    positions = []
+
+    for i in range(len(sequence) - len(motif) + 1):
+        if sequence[i:i + len(motif)] == motif:
+            positions.append(i)
+    return positions
