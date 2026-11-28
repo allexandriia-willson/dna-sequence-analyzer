@@ -9,18 +9,18 @@ I'm trying to build a Python application that will analyze DNA sequences and per
 - Generate complement sequences
 - Generate reverse complement sequences
 
-## Future Features
-- RNA transcription
-- FASTA file support
-- Motif searching
-- Open Reading Frame detection
-- Protein translation
+## Future Features (Ver. 2)
+- [ ] RNA transcription
+- [ ] FASTA file support
+- [ ] Motif searching
+- [ ] Open Reading Frame detection
+- [ ] Protein translation
 
 ## Status
-- [ ] Repository created
-- [ ] Project structure created
-- [ ] DNA validation
-- [ ] Nucleotide counting
-- [ ] GC content calculation
-- [ ] Complement generation
-- [ ] Reverse complement generation
+- [X] Repository created
+- [X] Project structure created
+- [X] DNA validation
+- [X] Nucleotide counting
+- [X] GC content calculation
+- [X] Complement generation
+- [X] Reverse complement generation
