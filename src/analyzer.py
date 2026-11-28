@@ -37,3 +37,9 @@ def get_complement(sequence):
         complement += complement_map[base]
 
     return complement
+
+def get_reverse_complement(sequence):
+    complement = get_complement(sequence)
+    reverse_complement = complement[::-1] # is python slicing
+
+    return reverse_complement
