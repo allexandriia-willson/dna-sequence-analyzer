@@ -12,7 +12,7 @@ I'm trying to build a Python application that will analyze DNA sequences and per
 ## Future Features (Ver. 2)
 - [X] RNA transcription
 - [X] FASTA file support
-- [ ] Motif searching
+- [X] Motif searching
 - [ ] Open Reading Frame detection
 - [ ] Protein translation
 
