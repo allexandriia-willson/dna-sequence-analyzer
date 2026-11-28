@@ -20,3 +20,20 @@ def calculate_gc_content(sequence):
                   len(sequence)) * 100
 
     return gc_content
+
+def get_complement(sequence):
+    sequence = sequence.upper()
+
+    complement_map = {
+        "A": "T",
+        "T": "A",
+        "G": "C",
+        "C": "G",
+    }
+
+    complement = ""
+
+    for base in sequence:
+        complement += complement_map[base]
+
+    return complement

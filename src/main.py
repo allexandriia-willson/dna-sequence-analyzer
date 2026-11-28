@@ -1,13 +1,18 @@
 # Main program file
 
 from validator import validate_sequence
-from analyzer import count_nucleotides, calculate_gc_content
+from analyzer import (
+    count_nucleotides, 
+    calculate_gc_content,
+    get_complement
+)
 
 sequence = input("Enter a DNA sequence: ")
 
 if validate_sequence(sequence):
     counts = count_nucleotides(sequence)
     gc_content = calculate_gc_content(sequence)
+    complement = get_complement(sequence)
 
     print("\n=== DNA Analysis Report ===")
     print(f"\nSequence Length: {len(sequence)}")
@@ -19,6 +24,7 @@ if validate_sequence(sequence):
     print(f"C: {counts['C']}")
 
     print(f"\nGC Content: {gc_content:.2f}%")
+    print(f"\nComplement: {complement}")
 
 else:
     print("Invalid DNA sequence")
